@@ -1,0 +1,4 @@
+connections:
+  - conn_id: httpdata_nginx_intrusion
+    conn_type: http
+    host: http://httpdata_nginx_intrusion
